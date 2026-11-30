@@ -30,22 +30,4 @@ if [ -d ~/cerebro ]; then
   ~/cerebro/install.sh
 fi
 
-cat <<'MSG'
-
-By hand, in this order:
-1. Tailscale: open it, sign in. Then `tailscale serve --bg ~/cerebro/artifacts` (tailnet only, never Funnel).
-2. 1Password: sign in, then enable the CLI integration in its settings.
-3. Git identity "Claude (mini)": new SSH key, add it to GitLab, `glab auth login` with the mini's token.
-4. `claude` (log in), Claude app, T3 Code, OpenBot (download from its site).
-5. System Settings > General > Login Items: add T3 Code, Claude, OpenBot, Tailscale.
-6. Keep FileVault on, no automatic login. After a reboot, type the password once on the TV:
-   that unlocks the disk and logs in, the Login Items start. Planned reboot: `sudo fdesetup authrestart`.
-   A keyboard with a USB receiver works on that screen (the Mac sees a USB keyboard).
-7. SSH, keys only (ed25519):
-   a. Mini: System Settings > General > Sharing > Remote Login on.
-   b. MacBook, if ~/.ssh/id_ed25519 does not exist yet: ssh-keygen -t ed25519
-   c. MacBook: ssh-copy-id -i ~/.ssh/id_ed25519.pub <user>@<mini>   (Tailscale name or local IP)
-   d. MacBook: ssh <user>@<mini> logs in without a password? Only then, on the mini:
-      printf 'PasswordAuthentication no\nKbdInteractiveAuthentication no\n' | sudo tee /etc/ssh/sshd_config.d/100-keys-only.conf
-   e. MacBook: ssh -o PubkeyAuthentication=no <user>@<mini> must now be refused.
-MSG
+echo "Done. Next steps: mini/README.md (from step 3 on)."
