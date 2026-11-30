@@ -6,10 +6,12 @@ Serveur toujours allumé (T3 Code, Claude Code, OpenBot), branché sur la TV, cl
 
 ## 0. La veille, sur le MacBook
 
-Pousser cerebro, pour que le mini puisse le cloner :
+Pousser cerebro, pour que le mini puisse le cloner. Le remote `github.com/Poulycroc/cerebro` n'a encore
+aucune branche : vérifie que le repo existe et qu'il est **privé** (il contient tes clients), sinon crée-le
+vide et privé sur GitHub. Puis :
 
 ```bash
-MacBook$ git -C ~/cerebro push
+MacBook$ git -C ~/cerebro push -u origin main
 ```
 
 ## 1. Premier démarrage du mini
