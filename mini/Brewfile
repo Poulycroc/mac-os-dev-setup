@@ -1,0 +1,42 @@
+# Mac mini: always-on agent server. `brew bundle --file mini/Brewfile`
+tap "oven-sh/bun"
+tap "raine/workmux"
+
+# shell and editor
+brew "git"
+brew "tmux"
+brew "raine/workmux/workmux"
+brew "neovim"
+brew "zoxide"
+brew "atuin"
+brew "fzf"
+brew "ripgrep"
+brew "fd"
+brew "bat"
+brew "jq"
+brew "tree"
+brew "lazygit"
+brew "htop"
+
+# dev
+brew "nvm"
+brew "pnpm"
+brew "oven-sh/bun/bun"
+brew "php"
+brew "composer"
+brew "glab"
+brew "gh"
+brew "python@3.11"
+
+# apps
+cask "orbstack"
+cask "claude"
+cask "claude-code"
+cask "t3-code"
+cask "tailscale-app"
+cask "1password"
+cask "1password-cli"
+cask "google-chrome"
+cask "ghostty"
+cask "obsidian"
+cask "font-jetbrains-mono-nerd-font"
